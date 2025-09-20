@@ -1,0 +1,6 @@
+body { font-family: sans-serif; margin: 2em; background: #faf8f6; }
+h1 { color: #333; }
+.cat { display: flex; margin-bottom: 1em; background: #fff; padding: 1em; border-radius: 8px; box-shadow: 0 2px 6px #0001;}
+.cat img { margin-right:1em; border-radius: 6px; }
+form input, form button { margin: 0.5em; }
+#map { margin-top: 1em; border-radius: 8px; border: 1px solid #ccc; }

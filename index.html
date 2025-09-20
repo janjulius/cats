@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Cat Catalog</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+  <script src="https://cdn.jsdelivr.net/npm/exif-js"></script>
+</head>
+<body>
+  <h1>Cat Catalog</h1>
+  <div id="auth">
+    <input type="password" id="password" placeholder="Enter secret password">
+    <button onclick="login()">Login</button>
+    <div id="authError" style="color:red;display:none;">Wrong password</div>
+  </div>
+  <div id="main" style="display:none;">
+    <h2>Add a Cat</h2>
+    <form id="catForm">
+      <input type="text" id="catName" placeholder="Cat's Name" required>
+      <input type="file" id="catPic" accept="image/*" required>
+      <input type="text" id="catLocation" placeholder="Location (lat,lng or address)" required>
+      <input type="datetime-local" id="catDate" required>
+      <button type="submit">Add Cat</button>
+      <div id="exifInfo"></div>
+    </form>
+    <h2>Catalog</h2>
+    <div id="catsList"></div>
+    <h2>Map of Cats</h2>
+    <div id="map" style="height:400px;"></div>
+  </div>
+  <script src="main.js"></script>
+</body>
+</html>
